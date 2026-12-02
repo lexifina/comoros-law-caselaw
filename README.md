@@ -1,4 +1,4 @@
-# Comores : décisions de justice (privé)
+# Comores : décisions de justice
 
 Décisions de justice relatives à l'Union des Comores, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md`. Un
 commit par décision, daté à midi (Indian/Comoro) du jour de la décision ; trailers `Decided`, `Court`, `Source`,
